@@ -1,0 +1,224 @@
+{
+ "machine": "x86_64 / Python 3.13.18",
+ "primitives": [
+  {
+   "algorithme": "Ed25519",
+   "pk_octets": 32,
+   "sk_octets": 32,
+   "sig_octets": 64,
+   "keygen_ms": 0.036,
+   "sign_ms": 0.066,
+   "verify_ms": 0.109,
+   "implementation": "OpenSSL (C)",
+   "a_etat": false
+  },
+  {
+   "algorithme": "ML-DSA-44",
+   "pk_octets": 1312,
+   "sk_octets": 2560,
+   "sig_octets": 2420,
+   "keygen_ms": 4.53,
+   "sign_ms": 26.025,
+   "verify_ms": 9.253,
+   "implementation": "Python pur",
+   "a_etat": false
+  },
+  {
+   "algorithme": "ML-DSA-65",
+   "pk_octets": 1952,
+   "sk_octets": 4032,
+   "sig_octets": 3309,
+   "keygen_ms": 12.932,
+   "sign_ms": 60.004,
+   "verify_ms": 13.889,
+   "implementation": "Python pur",
+   "a_etat": false
+  },
+  {
+   "algorithme": "LMS-SHA256-H10-W4",
+   "pk_octets": 56,
+   "sk_octets": 60,
+   "sig_octets": 2508,
+   "keygen_ms": 1116.11,
+   "sign_ms": 898.892,
+   "verify_ms": 0.418,
+   "implementation": "Python pur",
+   "a_etat": true
+  }
+ ],
+ "politiques": [
+  {
+   "politique": "Ed25519",
+   "surcout_image_octets": 3569,
+   "entete": 48,
+   "certificats": 3445,
+   "signatures": 76,
+   "verif_image_complete_ms": 8.89
+  },
+  {
+   "politique": "ML-DSA-44",
+   "surcout_image_octets": 7205,
+   "entete": 48,
+   "certificats": 4725,
+   "signatures": 2432,
+   "verif_image_complete_ms": 14.03
+  },
+  {
+   "politique": "ML-DSA-65",
+   "surcout_image_octets": 8734,
+   "entete": 48,
+   "certificats": 5365,
+   "signatures": 3321,
+   "verif_image_complete_ms": 16.59
+  },
+  {
+   "politique": "LMS-SHA256-H10-W4",
+   "surcout_image_octets": 6037,
+   "entete": 48,
+   "certificats": 3469,
+   "signatures": 2520,
+   "verif_image_complete_ms": 8.98
+  },
+  {
+   "politique": "Ed25519 + ML-DSA-44",
+   "surcout_image_octets": 10724,
+   "entete": 48,
+   "certificats": 8169,
+   "signatures": 2507,
+   "verif_image_complete_ms": 31.82
+  },
+  {
+   "politique": "Ed25519 + ML-DSA-65",
+   "surcout_image_octets": 12253,
+   "entete": 48,
+   "certificats": 8809,
+   "signatures": 3396,
+   "verif_image_complete_ms": 28.28
+  }
+ ],
+ "budget": [
+  {
+   "politique": "Ed25519",
+   "ram_verif_estimee_octets": 1840,
+   "ram_ok_64k": true,
+   "flash_chargeur_octets": 16416,
+   "racine_rom_octets": 32,
+   "emplacement_AB_octets": 122864,
+   "metadonnees_image_octets": 3569,
+   "part_metadonnees_pct": 2.9,
+   "flash_ok_256k": true
+  },
+  {
+   "politique": "ML-DSA-44",
+   "ram_verif_estimee_octets": 8496,
+   "ram_ok_64k": true,
+   "flash_chargeur_octets": 21792,
+   "racine_rom_octets": 1312,
+   "emplacement_AB_octets": 120176,
+   "metadonnees_image_octets": 7205,
+   "part_metadonnees_pct": 6.0,
+   "flash_ok_256k": true
+  },
+  {
+   "politique": "ML-DSA-65",
+   "ram_verif_estimee_octets": 8496,
+   "ram_ok_64k": true,
+   "flash_chargeur_octets": 22432,
+   "racine_rom_octets": 1952,
+   "emplacement_AB_octets": 119856,
+   "metadonnees_image_octets": 8734,
+   "part_metadonnees_pct": 7.29,
+   "flash_ok_256k": true
+  },
+  {
+   "politique": "LMS-SHA256-H10-W4",
+   "ram_verif_estimee_octets": 1328,
+   "ram_ok_64k": true,
+   "flash_chargeur_octets": 12344,
+   "racine_rom_octets": 56,
+   "emplacement_AB_octets": 124900,
+   "metadonnees_image_octets": 6037,
+   "part_metadonnees_pct": 4.83,
+   "flash_ok_256k": true
+  },
+  {
+   "politique": "Ed25519 + ML-DSA-44",
+   "ram_verif_estimee_octets": 8496,
+   "ram_ok_64k": true,
+   "flash_chargeur_octets": 30016,
+   "racine_rom_octets": 1344,
+   "emplacement_AB_octets": 116064,
+   "metadonnees_image_octets": 10724,
+   "part_metadonnees_pct": 9.24,
+   "flash_ok_256k": true
+  },
+  {
+   "politique": "Ed25519 + ML-DSA-65",
+   "ram_verif_estimee_octets": 8496,
+   "ram_ok_64k": true,
+   "flash_chargeur_octets": 30656,
+   "racine_rom_octets": 1984,
+   "emplacement_AB_octets": 115744,
+   "metadonnees_image_octets": 12253,
+   "part_metadonnees_pct": 10.59,
+   "flash_ok_256k": true
+  }
+ ],
+ "attaques": {
+  "rollback": {
+   "essais": 200,
+   "naive_reussite_pct": 100.0,
+   "corrigee_reussite_pct": 0.0
+  },
+  "tamper": [
+   {
+    "zone": "en-tête",
+    "essais": 200,
+    "naive_acceptee_pct": 23.5,
+    "corrigee_acceptee_pct": 0.0
+   },
+   {
+    "zone": "contenu",
+    "essais": 200,
+    "naive_acceptee_pct": 0.0,
+    "corrigee_acceptee_pct": 0.0
+   },
+   {
+    "zone": "certificats+signatures",
+    "essais": 200,
+    "naive_acceptee_pct": 0.0,
+    "corrigee_acceptee_pct": 0.0
+   }
+  ]
+ },
+ "parc": {
+  "sans révocation": {
+   "compromis_final_pct": 55.4,
+   "revoques_final_pct": 0.0,
+   "v3_final_pct": 0.0,
+   "attaques_acceptees": 554,
+   "attaques_refusees": 0
+  },
+  "révocation à J+2": {
+   "compromis_final_pct": 4.7,
+   "revoques_final_pct": 95.2,
+   "v3_final_pct": 95.2,
+   "attaques_acceptees": 47,
+   "attaques_refusees": 729
+  },
+  "révocation à J+5": {
+   "compromis_final_pct": 8.2,
+   "revoques_final_pct": 91.8,
+   "v3_final_pct": 91.8,
+   "attaques_acceptees": 82,
+   "attaques_refusees": 663
+  },
+  "révocation à J+20": {
+   "compromis_final_pct": 22.2,
+   "revoques_final_pct": 77.5,
+   "v3_final_pct": 77.5,
+   "attaques_acceptees": 222,
+   "attaques_refusees": 432
+  }
+ }
+}

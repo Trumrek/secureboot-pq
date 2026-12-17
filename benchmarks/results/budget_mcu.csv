@@ -1,0 +1,7 @@
+politique,ram_verif_estimee_octets,ram_ok_64k,flash_chargeur_octets,racine_rom_octets,emplacement_AB_octets,metadonnees_image_octets,part_metadonnees_pct,flash_ok_256k
+Ed25519,1840,True,16416,32,122864,3569,2.9,True
+ML-DSA-44,8496,True,21792,1312,120176,7205,6.0,True
+ML-DSA-65,8496,True,22432,1952,119856,8734,7.29,True
+LMS-SHA256-H10-W4,1328,True,12344,56,124900,6037,4.83,True
+Ed25519 + ML-DSA-44,8496,True,30016,1344,116064,10724,9.24,True
+Ed25519 + ML-DSA-65,8496,True,30656,1984,115744,12253,10.59,True

@@ -1,0 +1,18 @@
+=== A. Clé de signature unique gravée dans l'objet ===
+    [ACCEPTÉ] firmware malveillant signé avec la clé volée
+    -> aucun moyen de révoquer la clé à distance : parc compromis durablement
+
+=== B. Racine hors ligne + clés de signature révocables ===
+    objet en v4
+  1. Fuite des clés de signature, révocation pas encore reçue :
+    [ACCEPTÉ] firmware malveillant v5
+  2. Le constructeur révoque et fait une rotation :
+    [ACCEPTÉ] application de la CRL n°1
+    [REFUSÉ ] firmware malveillant v5 après révocation -> RevokedKey: clé 155fbbbde8ca854b révoquée
+    [ACCEPTÉ] firmware légitime v6 signé par les nouvelles clés
+  3. Contre-attaques de l'attaquant (sans la racine) :
+    [REFUSÉ ] CRL n°2 vide non signée -> BadCRL: CRL : signature racine Ed25519 absente ou invalide
+    [REFUSÉ ] rejeu de la CRL n°1 -> BadCRL: CRL n°1 pas plus récente que n°1
+    [REFUSÉ ] certificats émis par une fausse racine -> BadCertificate: certificat : signature racine Ed25519 absente ou invalide
+    objet en v6, CRL n°1
+

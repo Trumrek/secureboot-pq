@@ -1,0 +1,21 @@
+=== 1. Chaîne NAÏVE : signature du contenu seulement ===
+    [ACCEPTÉ] installation usine v1
+    [ACCEPTÉ] mise à jour légitime v2
+    compteur monotone = 2
+    [REFUSÉ ] rejeu direct de v1 (version 1) -> RollbackRefused: version 1 < 2
+    attaquant : en-tête v1 réécrit, version 1 -> 99 (4 octets modifiés)
+    [ACCEPTÉ] v1 avec version falsifiée à 99
+    firmware actif : b'FIRMWARE v1\x00debug_password=admin123\x00\x00\x00\x00\x00'
+    compteur monotone = 99 (la vraie v3 du constructeur sera désormais refusée)
+    => ATTAQUE RÉUSSIE
+
+=== 2. Chaîne CORRIGÉE : signature de l'en-tête (qui contient le haché) ===
+    [ACCEPTÉ] installation usine v1
+    [ACCEPTÉ] mise à jour légitime v2
+    compteur monotone = 2
+    [REFUSÉ ] rejeu direct de v1 (version 1) -> RollbackRefused: version 1 < version minimale 2
+    [REFUSÉ ] v1 avec version falsifiée à 99 -> BadSignature: signature Ed25519 invalide
+    firmware actif : version 2, compteur monotone = 2
+    => ATTAQUE ÉCHOUÉE
+
+Résumé : chaîne naïve compromise = True ; chaîne corrigée compromise = False

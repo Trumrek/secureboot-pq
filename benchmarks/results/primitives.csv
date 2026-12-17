@@ -1,0 +1,5 @@
+algorithme,pk_octets,sk_octets,sig_octets,keygen_ms,sign_ms,verify_ms,implementation,a_etat
+Ed25519,32,32,64,0.036,0.066,0.109,OpenSSL (C),False
+ML-DSA-44,1312,2560,2420,4.53,26.025,9.253,Python pur,False
+ML-DSA-65,1952,4032,3309,12.932,60.004,13.889,Python pur,False
+LMS-SHA256-H10-W4,56,60,2508,1116.11,898.892,0.418,Python pur,True
