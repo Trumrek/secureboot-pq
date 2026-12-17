@@ -1,13 +1,17 @@
 #!/usr/bin/env bash
 # Démonstration complète en ligne de commande (soutenance).
-# Usage : ./demo.sh     (crée un dossier demo/ à la racine du dépôt)
+# Usage : ./demo.sh          (crée un dossier demo/ à la racine du dépôt)
+#         PAUSE=1 ./demo.sh  (attend Entrée avant chaque étape : pratique pour un enregistrement vidéo)
 set -u
 cd "$(dirname "$0")"
 REPO=$(pwd)
-mkdir -p demo && cd demo
+rm -rf "$REPO/demo" && mkdir -p "$REPO/demo" && cd "$REPO/demo"
 export PYTHONPATH="$REPO"
 P="python3 -m secureboot_pq"
-step() { printf '\n\033[1m### %s\033[0m\n' "$*"; }
+step() {
+  if [ "${PAUSE:-0}" = "1" ]; then read -r -p $'\n[Entrée pour continuer] ' _; fi
+  printf '\n\033[1m### %s\033[0m\n' "$*"
+}
 
 step "Constructeur : racine hors ligne (Ed25519 + ML-DSA-65) et clés de signature"
 $P root-init --out root.json --pub root_pub.json
