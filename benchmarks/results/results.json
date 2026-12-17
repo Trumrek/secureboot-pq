@@ -1,14 +1,14 @@
 {
- "machine": "x86_64 / Python 3.13.18",
+ "machine": "aarch64 / Python 3.14.10",
  "primitives": [
   {
    "algorithme": "Ed25519",
    "pk_octets": 32,
    "sk_octets": 32,
    "sig_octets": 64,
-   "keygen_ms": 0.036,
-   "sign_ms": 0.066,
-   "verify_ms": 0.109,
+   "keygen_ms": 0.027,
+   "sign_ms": 0.048,
+   "verify_ms": 0.077,
    "implementation": "OpenSSL (C)",
    "a_etat": false
   },
@@ -17,9 +17,9 @@
    "pk_octets": 1312,
    "sk_octets": 2560,
    "sig_octets": 2420,
-   "keygen_ms": 4.53,
-   "sign_ms": 26.025,
-   "verify_ms": 9.253,
+   "keygen_ms": 4.033,
+   "sign_ms": 29.043,
+   "verify_ms": 4.702,
    "implementation": "Python pur",
    "a_etat": false
   },
@@ -28,9 +28,9 @@
    "pk_octets": 1952,
    "sk_octets": 4032,
    "sig_octets": 3309,
-   "keygen_ms": 12.932,
-   "sign_ms": 60.004,
-   "verify_ms": 13.889,
+   "keygen_ms": 6.571,
+   "sign_ms": 27.867,
+   "verify_ms": 7.275,
    "implementation": "Python pur",
    "a_etat": false
   },
@@ -39,9 +39,9 @@
    "pk_octets": 56,
    "sk_octets": 60,
    "sig_octets": 2508,
-   "keygen_ms": 1116.11,
-   "sign_ms": 898.892,
-   "verify_ms": 0.418,
+   "keygen_ms": 724.545,
+   "sign_ms": 757.951,
+   "verify_ms": 0.406,
    "implementation": "Python pur",
    "a_etat": true
   }
@@ -53,7 +53,7 @@
    "entete": 48,
    "certificats": 3445,
    "signatures": 76,
-   "verif_image_complete_ms": 8.89
+   "verif_image_complete_ms": 7.93
   },
   {
    "politique": "ML-DSA-44",
@@ -61,7 +61,7 @@
    "entete": 48,
    "certificats": 4725,
    "signatures": 2432,
-   "verif_image_complete_ms": 14.03
+   "verif_image_complete_ms": 12.82
   },
   {
    "politique": "ML-DSA-65",
@@ -69,7 +69,7 @@
    "entete": 48,
    "certificats": 5365,
    "signatures": 3321,
-   "verif_image_complete_ms": 16.59
+   "verif_image_complete_ms": 15.48
   },
   {
    "politique": "LMS-SHA256-H10-W4",
@@ -77,7 +77,7 @@
    "entete": 48,
    "certificats": 3469,
    "signatures": 2520,
-   "verif_image_complete_ms": 8.98
+   "verif_image_complete_ms": 8.3
   },
   {
    "politique": "Ed25519 + ML-DSA-44",
@@ -85,7 +85,7 @@
    "entete": 48,
    "certificats": 8169,
    "signatures": 2507,
-   "verif_image_complete_ms": 31.82
+   "verif_image_complete_ms": 20.86
   },
   {
    "politique": "Ed25519 + ML-DSA-65",
@@ -93,7 +93,7 @@
    "entete": 48,
    "certificats": 8809,
    "signatures": 3396,
-   "verif_image_complete_ms": 28.28
+   "verif_image_complete_ms": 23.64
   }
  ],
  "budget": [
